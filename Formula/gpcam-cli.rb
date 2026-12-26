@@ -3,8 +3,8 @@ class GpcamCli < Formula
 
   desc "Unofficial tools for the GoPro cloud"
   homepage "https://github.com/genarocosta/gpcam-cli"
-  url "https://github.com/genarocosta/gpcam-cli/archive/refs/tags/v0.1.0.tar.gz"
-  sha256 "1e87f25466595c42d1acbeb902362f1c0b58bc0e43a9e56fc50e3d337070d00c"
+  url "https://github.com/genarocosta/gpcam-cli/archive/refs/tags/v0.1.1.tar.gz"
+  sha256 "2622d45caa1dad027d4c45cffae4cf618f0fc7884e6f2d8d1e541b285e84dedb"
   license "BSD-3-Clause"
 
   depends_on "ffmpeg"
